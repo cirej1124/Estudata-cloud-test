@@ -1,0 +1,10 @@
+{
+  "name": "E-Studata",
+  "short_name": "E-Studata",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e293b",
+  "description": "Teacher management, attendance, grading, reporting, and backup application."
+}
