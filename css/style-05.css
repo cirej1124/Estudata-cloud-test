@@ -1,0 +1,226 @@
+
+/* Personal color themes */
+:root{--personal-primary:#2563eb;--personal-primary-dark:#1d4ed8;--personal-soft:#eff6ff;--personal-accent:#60a5fa}
+body.theme-ocean{--personal-primary:#0891b2;--personal-primary-dark:#0e7490;--personal-soft:#ecfeff;--personal-accent:#22d3ee}
+body.theme-emerald{--personal-primary:#059669;--personal-primary-dark:#047857;--personal-soft:#ecfdf5;--personal-accent:#34d399}
+body.theme-purple{--personal-primary:#7c3aed;--personal-primary-dark:#6d28d9;--personal-soft:#f5f3ff;--personal-accent:#a78bfa}
+body.theme-rose{--personal-primary:#e11d48;--personal-primary-dark:#be123c;--personal-soft:#fff1f2;--personal-accent:#fb7185}
+body.theme-amber{--personal-primary:#d97706;--personal-primary-dark:#b45309;--personal-soft:#fffbeb;--personal-accent:#fbbf24}
+body.theme-slate{--personal-primary:#475569;--personal-primary-dark:#334155;--personal-soft:#f8fafc;--personal-accent:#94a3b8}
+body.theme-indigo{--personal-primary:#4f46e5;--personal-primary-dark:#4338ca;--personal-soft:#eef2ff;--personal-accent:#818cf8}
+body.theme-ocean .bg-brand-600,body.theme-emerald .bg-brand-600,body.theme-purple .bg-brand-600,body.theme-rose .bg-brand-600,body.theme-amber .bg-brand-600,body.theme-slate .bg-brand-600,body.theme-indigo .bg-brand-600,
+body.theme-ocean .bg-brand-500,body.theme-emerald .bg-brand-500,body.theme-purple .bg-brand-500,body.theme-rose .bg-brand-500,body.theme-amber .bg-brand-500,body.theme-slate .bg-brand-500,body.theme-indigo .bg-brand-500{background-color:var(--personal-primary)!important}
+body.theme-ocean .hover\\:bg-brand-700:hover,body.theme-emerald .hover\\:bg-brand-700:hover,body.theme-purple .hover\\:bg-brand-700:hover,body.theme-rose .hover\\:bg-brand-700:hover,body.theme-amber .hover\\:bg-brand-700:hover,body.theme-slate .hover\\:bg-brand-700:hover,body.theme-indigo .hover\\:bg-brand-700:hover{background-color:var(--personal-primary-dark)!important}
+body.theme-ocean .text-brand-600,body.theme-emerald .text-brand-600,body.theme-purple .text-brand-600,body.theme-rose .text-brand-600,body.theme-amber .text-brand-600,body.theme-slate .text-brand-600,body.theme-indigo .text-brand-600{color:var(--personal-primary)!important}
+body.theme-ocean .border-brand-600,body.theme-emerald .border-brand-600,body.theme-purple .border-brand-600,body.theme-rose .border-brand-600,body.theme-amber .border-brand-600,body.theme-slate .border-brand-600,body.theme-indigo .border-brand-600{border-color:var(--personal-primary)!important}
+body.theme-ocean .bg-brand-50,body.theme-emerald .bg-brand-50,body.theme-purple .bg-brand-50,body.theme-rose .bg-brand-50,body.theme-amber .bg-brand-50,body.theme-slate .bg-brand-50,body.theme-indigo .bg-brand-50{background-color:var(--personal-soft)!important}
+body.theme-ocean .text-brand-500,body.theme-emerald .text-brand-500,body.theme-purple .text-brand-500,body.theme-rose .text-brand-500,body.theme-amber .text-brand-500,body.theme-slate .text-brand-500,body.theme-indigo .text-brand-500{color:var(--personal-primary)!important}
+body.theme-ocean .focus\\:border-brand-500:focus,body.theme-emerald .focus\\:border-brand-500:focus,body.theme-purple .focus\\:border-brand-500:focus,body.theme-rose .focus\\:border-brand-500:focus,body.theme-amber .focus\\:border-brand-500:focus,body.theme-slate .focus\\:border-brand-500:focus,body.theme-indigo .focus\\:border-brand-500:focus{border-color:var(--personal-primary)!important}
+/* Excel import modal: keep preview/table content inside the popup */
+#importEClassModal{z-index:10000!important}
+#importEClassModal>div{height:min(92vh,760px);max-height:92vh;display:flex;flex-direction:column;overflow:hidden}
+#importEClassModal .eclass-import-body{overflow-y:auto;overflow-x:hidden;min-height:0}
+#importEClassPreview{max-width:100%;overflow-x:auto;overflow-y:auto;word-break:break-word;white-space:normal}
+#importEClassPreview table{max-width:100%;display:block;overflow-x:auto}
+#importEClassPreview td,#importEClassPreview th{white-space:nowrap}
+/* Exam scanner: phone-camera surface matching the supplied reference */
+#examScanModal{
+    padding:0!important;
+    background:#000!important;
+}
+#examScanModal .exam-scanner-shell{
+    width:100vw!important;
+    height:100dvh;
+    max-height:none!important;
+    max-width:none!important;
+    border-radius:0;
+    background:#fff;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    margin:0!important;
+}
+#examScanModal .exam-scanner-shell>.relative{
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    min-height:0;
+}
+.exam-scanner-appbar{
+    height:72px;
+    min-height:72px;
+    background:#fff;
+    color:#111827;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:calc(env(safe-area-inset-top) + 7px) 12px 7px 14px;
+    border-bottom:1px solid #f1f5f9;
+}
+.exam-scanner-appbar button{
+    width:28px;
+    height:40px;
+    display:grid;
+    place-items:center;
+    color:#111827;
+    flex-shrink:0;
+}
+.exam-scanner-appbar .exam-scanner-title{
+    flex:1;
+    min-width:0;
+    line-height:1.05;
+    font-size:14px;
+}
+.exam-scanner-appbar .exam-scanner-title strong{
+    display:block;
+    font-weight:500;
+}
+.exam-scanner-appbar .exam-scanner-title span{
+    display:block;
+    margin-top:4px;
+    font-size:12px;
+}
+.exam-scanner-appbar .exam-scanner-menu-button{
+    font-size:22px;
+    letter-spacing:2px;
+}
+.exam-scanner-top-link{
+    height:26px;
+    min-height:26px;
+    display:grid;
+    place-items:center;
+    background:#fff;
+    color:#4779b4;
+    font-size:11px;
+    border-bottom:1px solid #f8fafc;
+}
+.exam-scanner-camera-panel{
+    position:relative;
+    flex:none;
+    width:min(100%,75dvh);
+    height:calc(100dvh - 98px);
+    min-height:0;
+    align-self:center;
+    background:#050505;
+    overflow:hidden;
+}
+#examScanVideo{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    min-height:0;
+    background:#050505;
+    object-fit:cover;
+}
+#examScanGuideSvg{display:none}
+.exam-scanner-corner{
+    position:absolute;
+    width:18%;
+    max-width:116px;
+    aspect-ratio:1/1;
+    border:2px solid #1539d6;
+    pointer-events:none;
+}
+.exam-scanner-corner.tl{left:3.5%;top:8.5%}
+.exam-scanner-corner.tr{right:3.5%;top:8.5%}
+.exam-scanner-corner.bl{left:3.5%;bottom:8.5%}
+.exam-scanner-corner.br{right:3.5%;bottom:8.5%}
+.exam-scanner-shutter{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:54px;
+    height:54px;
+    border-radius:999px;
+    background:#fff!important;
+    border:0;
+    box-shadow:0 0 0 1px rgba(255,255,255,.8),0 2px 7px rgba(0,0,0,.25);
+    color:transparent!important;
+    z-index:3;
+}
+.exam-scanner-shutter:after{
+    content:'';
+    position:absolute;
+    left:-3px;
+    top:50%;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#3479d1;
+    transform:translateY(-50%);
+}
+.exam-scanner-shutter:disabled{opacity:.5;cursor:not-allowed}
+.exam-scanner-status{
+    position:absolute;
+    left:12px;
+    right:12px;
+    bottom:12px;
+    z-index:2;
+    padding:6px 10px;
+    border-radius:999px;
+    background:rgba(0,0,0,.48);
+    color:#fff;
+    font-size:10px;
+    text-align:center;
+    pointer-events:none;
+}
+.exam-scanner-tools{
+    position:absolute;
+    top:10px;
+    right:10px;
+    z-index:5;
+    width:min(250px,calc(100% - 20px));
+    padding:8px;
+    border-radius:12px;
+    background:rgba(255,255,255,.97);
+    box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.exam-scanner-tools.hidden{display:none}
+.exam-scanner-tools button{
+    width:100%;
+    margin:0;
+    padding:9px 10px;
+    border-radius:8px;
+    text-align:left;
+    font-size:12px;
+    font-weight:600;
+}
+.exam-scanner-tools button+button{margin-top:4px}
+.exam-scanner-tools .tools-primary{background:#eff6ff;color:#1d4ed8}
+.exam-scanner-tools .tools-secondary{background:#f8fafc;color:#334155}
+.exam-scanner-upload-panel,
+.exam-scanner-manual-panel{
+    flex:1;
+    min-height:0;
+    padding:16px;
+    overflow:auto;
+    background:#fff;
+}
+#examUploadPanel,#examManualPanel{width:100%}
+#examCameraPanel.hidden,#examUploadPanel.hidden,#examManualPanel.hidden{display:none}
+#examScanModeButtons{display:none}
+#examScanStatus.exam-scanner-status{display:block}
+#examScanStatus:empty{display:none}
+#examScanModal .tap-status{margin-bottom:10px}
+#examScanModal #examManualCanvas{max-height:calc(100dvh - 180px);object-fit:contain}
+#examScanModal .exam-scanner-upload-card{
+    margin-top:18vh;
+    border:2px dashed #cbd5e1;
+    border-radius:14px;
+    padding:28px 18px;
+    text-align:center;
+    background:#f8fafc;
+}
+#examScanModal .exam-scanner-upload-card button{
+    margin-top:14px;
+}
+@media(min-width:700px){
+    #examScanModal{background:#000!important}
+    #examScanModal .exam-scanner-shell{
+        width:100vw!important;
+        height:100dvh!important;
+        box-shadow:none;
+    }
+}

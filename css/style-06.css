@@ -1,0 +1,2 @@
+
+#androidLongBackHint{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:99999;display:none;padding:9px 14px;border-radius:999px;background:rgba(15,23,42,.92);color:#fff;font:600 12px system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.22);pointer-events:none}
